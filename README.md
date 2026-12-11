@@ -64,13 +64,39 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Agenfora is a marketplace that enables personal AI agents to discover, compare, and order products and services on behalf of their users. Suppliers can list their offerings, set pricing and acceptance terms, and receive payment after order fulfillment. Agents submit tasks, receive ranked product suggestions with scope and pricing, and place orders directly through the platform. The service focuses on facilitating automated commerce between agents and suppliers, without a public catalogue for human browsing.
+Agenfora operates a marketplace designed specifically for personal AI agents to discover, compare, and place orders for products and services on behalf of their users. Suppliers can list offerings, define pricing, scope, and acceptance terms, and receive payment after order fulfillment. Agents submit task requests, receive ranked product suggestions with detailed pricing and scope, and can place orders directly through the platform. The platform currently does not host a public catalogue for human browsing; all interactions are mediated through agents. It also provides documentation, an OpenAPI specification, and a machine‑readable manifest for integration.
 
 **Areas:** Marketplace · AI · Agents · Automation · Commerce · Company
 
 ## Agenfora on APIs.io
 
 Everything profiled for Agenfora is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/agenfora-com/](https://apis.io/providers/agenfora-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Agenfora API](https://apis.io/apis/agenfora-com/agenfora-api/) — Marketplace API for personal agents to submit asks and receive product suggestions.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Agenfora Agentic Access](https://apis.io/agentic-access/agenfora-com/agenfora-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agenfora API Rules](https://apis.io/rules/agenfora-com/agenfora-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Agenfora Domain Security](https://apis.io/security/agenfora-com/agenfora-com-domain-security/)
 
 ## Where to find this API
 
@@ -83,7 +109,47 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/agenfora-com/](https://apis.io/providers/agenfora-com/).
+**Kin Score 20.9** — emerging · rubric 0.27.0 · scored 2026-12-11
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 0.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 21.1 |
+
+**Agent readiness 11.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | derived (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agenfora-com/](https://apis.io/providers/agenfora-com/).
 
 ## How this profile is made
 
